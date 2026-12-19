@@ -32,3 +32,7 @@ The game uses a native Android WebView with an entirely local JavaScript first-p
 ## Test
 Run `node tests/test-core.cjs` in the project folder for deterministic simulation tests.
 The v1.0 APK passed Android signature and alignment verification, plus simulation and headless Chromium gameplay/menu tests. Physical Android device, hardware performance, audio and haptics have not been verified.
+
+## Licence
+
+Original code and documentation are [source-available under the ENTITY-ZERO Non-Commercial Licence 1.0](LICENSE). Free personal and educational use, modification and sharing are permitted for non-commercial purposes with attribution. Commercial use, including resale and internal business use, requires prior written permission. Third-party terms and earlier grants remain in force. [Previous licence](https://github.com/Black7i77/ENTITY-ZERO/blob/45f076a9b1df28ffcd0066d748e8f576df926919/LICENSE). See [licensing details](LICENSING.md).
